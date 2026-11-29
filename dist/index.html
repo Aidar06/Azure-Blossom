@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8f4eb" />
+    <meta name="color-scheme" content="light" />
+    <meta name="robots" content="index, follow" />
+    <meta name="application-name" content="Blue Bird Invitation" />
+    <meta name="description" content="Свадебное приглашение Бекзата и Алины" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="Бекзат &amp; Алина — свадебное приглашение" />
+    <meta property="og:description" content="Приглашаем вас разделить с нами этот особенный день — 12 июня 2027 года." />
+    <meta property="og:image" content="assets/images/preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Бекзат &amp; Алина — свадебное приглашение" />
+    <meta name="twitter:description" content="Приглашаем вас разделить с нами этот особенный день — 12 июня 2027 года." />
+    <meta name="twitter:image" content="assets/images/preview.png" />
+    <title>Бекзат & Алина — свадебное приглашение</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="assets/fonts/cormorant-regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/images/ornamental-frame.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-loader" id="siteLoader" role="status" aria-live="polite">
+      <span aria-hidden="true"></span>
+      <p id="loaderText">Готовим приглашение…</p>
+    </div>
+    <main class="invitation-shell">
+      <section class="hero" aria-labelledby="couple-names">
+        <div class="paper-grain" aria-hidden="true"></div>
+
+        <img class="decor fabric fabric-top" src="assets/images/fabric-top-left.png" alt="" fetchpriority="high" />
+        <img class="decor fabric fabric-bottom" src="assets/images/fabric-bottom-ribbon.png" alt="" />
+        <img class="decor flowers flowers-top" src="assets/images/flowers-top-right.png" alt="" fetchpriority="high" />
+        <img class="decor flowers flowers-bottom" src="assets/images/flowers-bottom-left.png" alt="" />
+        <img class="decor ornament" src="assets/images/ornamental-frame.png" alt="" fetchpriority="high" />
+
+        <div class="hero-copy">
+          <h1 id="couple-names" class="names">
+            <span>Бекзат</span>
+            <i>&amp;</i>
+            <span>Алина</span>
+          </h1>
+          <div class="date" aria-label="12 июня 2027 года">
+            <span>12</span><b></b><span>06</span><b></b><span>2027</span>
+          </div>
+        </div>
+
+        <div class="scroll-note" aria-hidden="true">
+          <span>Листайте вниз</span>
+          <b></b>
+        </div>
+      </section>
+
+      <section class="letter-section" aria-labelledby="letter-title">
+        <div class="paper-grain" aria-hidden="true"></div>
+
+        <h2 id="letter-title" class="letter-heading">Дорогие родные<br />и друзья!</h2>
+
+        <div class="letter-scene">
+          <img
+            class="letter-envelope"
+            src="assets/images/envelope-blank.png"
+            alt=""
+            loading="lazy"
+          />
+
+          <div class="letter-copy">
+            <p>
+              Мы будем счастливы разделить с вами этот особенный день.
+              Приглашаем вас стать частью нашего свадебного торжества!
+            </p>
+          </div>
+
+          <img
+            class="letter-flowers"
+            src="assets/images/flowers-side.png"
+            alt=""
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <section class="calendar-section" aria-labelledby="calendar-title">
+        <div class="paper-grain" aria-hidden="true"></div>
+
+        <div class="calendar-card" aria-label="Календарь на июнь 2027 года">
+          <img
+            class="calendar-frame"
+            src="assets/images/venue-ornamental-frame.png"
+            alt=""
+            loading="lazy"
+          />
+
+          <div class="calendar-content">
+            <p class="calendar-kicker">Сохраните эту дату</p>
+            <h2 id="calendar-title" class="calendar-title">
+              <strong>12</strong>
+              <span>июня</span>
+              <small>2027</small>
+            </h2>
+            <div class="calendar-weekdays" aria-hidden="true">
+              <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+            </div>
+            <div class="calendar-days">
+              <span class="empty" aria-hidden="true"></span>
+              <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+              <span>7</span><span>8</span><span>9</span><span>10</span><span>11</span>
+              <span class="wedding-day" aria-current="date">12<i aria-hidden="true"></i></span>
+              <span>13</span>
+              <span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+              <span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span>
+              <span>28</span><span>29</span><span>30</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="location-section" aria-labelledby="location-title">
+        <div class="paper-grain" aria-hidden="true"></div>
+        <img
+          class="location-flowers location-flowers-top"
+          src="assets/images/location-flowers-top-left.png"
+          alt=""
+          loading="lazy"
+        />
+        <img
+          class="location-flowers location-flowers-bottom"
+          src="assets/images/location-flowers-bottom-right.png"
+          alt=""
+          loading="lazy"
+        />
+
+        <div class="location-copy">
+          <p class="location-kicker">Место торжества</p>
+          <span class="location-type">Банкетный зал</span>
+          <h2 id="location-title">Изумруд</h2>
+          <b class="location-flourish" aria-hidden="true">❦</b>
+          <address>г. Бишкек, ул. Чуй, 123</address>
+          <a
+            class="location-map"
+            href="https://www.google.com/maps/search/?api=1&amp;query=%D0%B3.%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C%20%D1%83%D0%BB.%20%D0%A7%D1%83%D0%B9%2C%20123"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Открыть на карте</a>
+        </div>
+      </section>
+
+      <section class="events-section" aria-labelledby="events-title">
+        <img
+          class="events-paper"
+          src="assets/images/events-torn-paper-v3.png"
+          alt=""
+          loading="lazy"
+        />
+
+        <div class="events-inner">
+          <header class="events-heading">
+            <p>Этот особенный день</p>
+            <h2 id="events-title">Программа дня</h2>
+          </header>
+
+          <svg class="events-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <clipPath id="events-line-clip" clipPathUnits="userSpaceOnUse">
+                <rect class="events-line-reveal" x="0" y="0" width="100" height="0" />
+              </clipPath>
+            </defs>
+            <path class="events-line-progress" clip-path="url(#events-line-clip)" d="M50 0 C68 13 68 26 50 38 C32 50 32 62 50 74 C68 86 66 94 50 100" />
+          </svg>
+
+          <ol class="events-list">
+            <li class="event-item event-left" style="--event-top: 28%; --event-delay: 0.02">
+              <time>16:30</time>
+              <h3>Встреча гостей</h3>
+            </li>
+            <li class="event-item event-right" style="--event-top: 40%; --event-delay: 0.15">
+              <time>17:00</time>
+              <h3>Свадебная церемония</h3>
+            </li>
+            <li class="event-item event-left" style="--event-top: 52%; --event-delay: 0.28">
+              <time>18:00</time>
+              <h3>Праздничный ужин</h3>
+            </li>
+            <li class="event-item event-right" style="--event-top: 64%; --event-delay: 0.41">
+              <time>20:00</time>
+              <h3>Танцы и веселье</h3>
+            </li>
+            <li class="event-item event-left" style="--event-top: 76%; --event-delay: 0.54">
+              <time>23:00</time>
+              <h3>Завершение вечера</h3>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="wishes-section" aria-labelledby="wishes-title">
+        <div class="paper-grain" aria-hidden="true"></div>
+        <img
+          class="wishes-flower wishes-flower-top"
+          src="assets/images/flowers-top-right.png"
+          alt=""
+          loading="lazy"
+        />
+        <img
+          class="wishes-flower wishes-flower-bottom"
+          src="assets/images/flowers-bottom-left.png"
+          alt=""
+          loading="lazy"
+        />
+
+        <div class="wishes-card">
+          <p class="wishes-kicker">От всего сердца</p>
+          <h2 id="wishes-title">Наши пожелания</h2>
+          <span class="wishes-flourish" aria-hidden="true">❦</span>
+          <p class="wishes-text">
+            Самый ценный подарок для нас — ваше присутствие, улыбки и хорошее настроение!
+          </p>
+        </div>
+      </section>
+
+      <section class="rsvp-section" aria-labelledby="rsvp-title">
+        <div class="paper-grain" aria-hidden="true"></div>
+        <img
+          class="rsvp-flower"
+          src="assets/images/flowers-side.png"
+          alt=""
+          loading="lazy"
+        />
+        <img
+          class="rsvp-ribbon"
+          src="assets/images/fabric-bottom-ribbon.png"
+          alt=""
+          loading="lazy"
+        />
+
+        <div class="rsvp-card">
+          <header class="rsvp-heading">
+            <p>Ваш ответ поможет нам</p>
+            <h2 id="rsvp-title">Будете ли вы с нами?</h2>
+            <span aria-hidden="true">❦</span>
+          </header>
+
+          <form class="rsvp-form" id="guest-rsvp-form">
+            <label class="rsvp-field">
+              <span>Ваше имя</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться?" required />
+            </label>
+
+            <fieldset class="attendance-field">
+              <legend>Вы сможете прийти?</legend>
+              <div class="attendance-options">
+                <label>
+                  <input type="radio" name="attendance" value="true" checked />
+                  <span>С радостью приду</span>
+                </label>
+                <label>
+                  <input type="radio" name="attendance" value="false" />
+                  <span>К сожалению, не смогу</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="guest-count-field" id="guest-count-field">
+              <span>Количество гостей</span>
+              <div class="guest-counter" role="group" aria-label="Количество гостей">
+                <button type="button" id="guest-count-minus" aria-label="Уменьшить количество гостей">−</button>
+                <output id="guest-count-value" aria-live="polite">1</output>
+                <button type="button" id="guest-count-plus" aria-label="Увеличить количество гостей">+</button>
+              </div>
+              <input type="hidden" id="guest-count" name="count" value="1" />
+            </div>
+
+            <label class="rsvp-field">
+              <span>Пожелание молодожёнам</span>
+              <textarea name="wish" rows="4" placeholder="Напишите несколько тёплых слов"></textarea>
+            </label>
+
+            <button class="rsvp-submit" type="submit">Отправить ответ</button>
+            <p class="rsvp-status" id="rsvp-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="countdown-section" aria-labelledby="countdown-title">
+        <div class="paper-grain" aria-hidden="true"></div>
+        <div class="countdown-envelope">
+          <img
+            src="assets/images/countdown-envelope-flowers.png"
+            alt=""
+            loading="lazy"
+          />
+          <div class="countdown-copy">
+            <h2 id="countdown-title">
+              <span class="countdown-pretitle">До</span>
+              <span>нашей свадьбы</span>
+            </h2>
+            <div class="countdown-grid" aria-label="Обратный отсчёт до свадьбы">
+              <div><strong data-countdown-days>000</strong><span>дней</span></div>
+              <div><strong data-countdown-hours>00</strong><span>часов</span></div>
+              <div><strong data-countdown-minutes>00</strong><span>минут</span></div>
+              <div><strong data-countdown-seconds>00</strong><span>секунд</span></div>
+            </div>
+            <p class="countdown-signature">
+              <span>С любовью,</span>
+              <strong>Бекзат &amp; Алина</strong>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <nav class="language-menu" id="languageMenu" aria-label="Выбор языка" hidden>
+      <button class="language-menu__toggle" id="languageToggle" type="button" aria-expanded="false" aria-label="Выбрать язык">
+        <span id="currentLanguage">RU</span>
+      </button>
+      <div class="language-menu__panel" id="languageOptions" role="group">
+        <button type="button" data-language="ru" aria-pressed="true">RU</button>
+        <button type="button" data-language="ky" aria-pressed="false">KG</button>
+        <button type="button" data-language="kk" aria-pressed="false">KZ</button>
+      </div>
+    </nav>
+    <noscript><p class="noscript-message">Для работы формы и таймера включите JavaScript.</p></noscript>
+  </body>
+</html>

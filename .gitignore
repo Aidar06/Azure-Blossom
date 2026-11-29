@@ -1,0 +1,10 @@
+node_modules/
+.chrome-qa/
+.vercel/
+.DS_Store
+Thumbs.db
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+!README.md

@@ -1,0 +1,7 @@
+.chrome-qa/
+node_modules/
+scripts/screenshot.mjs
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
