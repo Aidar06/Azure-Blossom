@@ -21,7 +21,8 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="preload" href="assets/fonts/cormorant-regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/images/ornamental-frame.png" as="image" />
+    <link rel="preload" href="assets/images/ornamental-frame.webp" as="image" type="image/webp" />
+    <link rel="preload" href="assets/images/flowers-top-right.webp" as="image" type="image/webp" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
@@ -34,11 +35,11 @@
       <section class="hero" aria-labelledby="couple-names">
         <div class="paper-grain" aria-hidden="true"></div>
 
-        <img class="decor fabric fabric-top" src="assets/images/fabric-top-left.png" alt="" fetchpriority="high" />
-        <img class="decor fabric fabric-bottom" src="assets/images/fabric-bottom-ribbon.png" alt="" />
-        <img class="decor flowers flowers-top" src="assets/images/flowers-top-right.png" alt="" fetchpriority="high" />
-        <img class="decor flowers flowers-bottom" src="assets/images/flowers-bottom-left.png" alt="" />
-        <img class="decor ornament" src="assets/images/ornamental-frame.png" alt="" fetchpriority="high" />
+        <img class="decor fabric fabric-top" src="assets/images/fabric-top-left.webp" alt="" fetchpriority="high" decoding="async" />
+        <img class="decor fabric fabric-bottom" src="assets/images/fabric-bottom-ribbon.webp" alt="" decoding="async" />
+        <img class="decor flowers flowers-top" src="assets/images/flowers-top-right.webp" alt="" fetchpriority="high" decoding="async" />
+        <img class="decor flowers flowers-bottom" src="assets/images/flowers-bottom-left.webp" alt="" decoding="async" />
+        <img class="decor ornament" src="assets/images/ornamental-frame.webp" alt="" fetchpriority="high" decoding="async" />
 
         <div class="hero-copy">
           <h1 id="couple-names" class="names">
@@ -65,9 +66,10 @@
         <div class="letter-scene">
           <img
             class="letter-envelope"
-            src="assets/images/envelope-blank.png"
+            src="assets/images/envelope-blank.webp"
             alt=""
             loading="lazy"
+            decoding="async"
           />
 
           <div class="letter-copy">
@@ -79,9 +81,10 @@
 
           <img
             class="letter-flowers"
-            src="assets/images/flowers-side.png"
+            src="assets/images/flowers-side.webp"
             alt=""
             loading="lazy"
+            decoding="async"
           />
         </div>
       </section>
@@ -92,9 +95,10 @@
         <div class="calendar-card" aria-label="Календарь на июнь 2027 года">
           <img
             class="calendar-frame"
-            src="assets/images/venue-ornamental-frame.png"
+            src="assets/images/venue-ornamental-frame.webp"
             alt=""
             loading="lazy"
+            decoding="async"
           />
 
           <div class="calendar-content">
@@ -125,15 +129,17 @@
         <div class="paper-grain" aria-hidden="true"></div>
         <img
           class="location-flowers location-flowers-top"
-          src="assets/images/location-flowers-top-left.png"
+          src="assets/images/location-flowers-top-left.webp"
           alt=""
           loading="lazy"
+          decoding="async"
         />
         <img
           class="location-flowers location-flowers-bottom"
-          src="assets/images/location-flowers-bottom-right.png"
+          src="assets/images/location-flowers-bottom-right.webp"
           alt=""
           loading="lazy"
+          decoding="async"
         />
 
         <div class="location-copy">
@@ -154,9 +160,10 @@
       <section class="events-section" aria-labelledby="events-title">
         <img
           class="events-paper"
-          src="assets/images/events-torn-paper-v3.png"
+          src="assets/images/events-torn-paper-v3.webp"
           alt=""
           loading="lazy"
+          decoding="async"
         />
 
         <div class="events-inner">
@@ -203,15 +210,17 @@
         <div class="paper-grain" aria-hidden="true"></div>
         <img
           class="wishes-flower wishes-flower-top"
-          src="assets/images/flowers-top-right.png"
+          src="assets/images/flowers-top-right.webp"
           alt=""
           loading="lazy"
+          decoding="async"
         />
         <img
           class="wishes-flower wishes-flower-bottom"
-          src="assets/images/flowers-bottom-left.png"
+          src="assets/images/flowers-bottom-left.webp"
           alt=""
           loading="lazy"
+          decoding="async"
         />
 
         <div class="wishes-card">
@@ -228,15 +237,17 @@
         <div class="paper-grain" aria-hidden="true"></div>
         <img
           class="rsvp-flower"
-          src="assets/images/flowers-side.png"
+          src="assets/images/flowers-side.webp"
           alt=""
           loading="lazy"
+          decoding="async"
         />
         <img
           class="rsvp-ribbon"
-          src="assets/images/fabric-bottom-ribbon.png"
+          src="assets/images/fabric-bottom-ribbon.webp"
           alt=""
           loading="lazy"
+          decoding="async"
         />
 
         <div class="rsvp-card">
@@ -291,9 +302,10 @@
         <div class="paper-grain" aria-hidden="true"></div>
         <div class="countdown-envelope">
           <img
-            src="assets/images/countdown-envelope-flowers.png"
+            src="assets/images/countdown-envelope-flowers.webp"
             alt=""
             loading="lazy"
+            decoding="async"
           />
           <div class="countdown-copy">
             <h2 id="countdown-title">
